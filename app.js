@@ -2,7 +2,7 @@ const $=id=>document.getElementById(id),all=Object.fromEntries(SHOP.items.map(i=
 let q={};try{const s=JSON.parse(localStorage.getItem("sp-cart2"))||{};for(const k in s)if(all[k]&&s[k]>0)q[k]=s[k]}catch(e){}
 const addBtn=(id,name)=>`<button class="add" type="button" data-add="${id}" aria-label="Add ${name}">+</button>`;
 for(const [id,n,p,d,pic,g] of SHOP.items){
-const src=g==="main"?`images/${pic}.webp`:`images/items/${id}.webp`;
+const R={plate:"r-saag",roti:"r-roti",combo:"r-meal",lassi:"r-lassi"}[id],src=R?`images/${R}.webp`:g==="main"?`images/${pic}.webp`:`images/items/${id}.webp`;
 $(g).insertAdjacentHTML("beforeend",`<article class="item card"><img src="${src}" alt="${n}" loading="lazy"><h4>${n}</h4><p>${d}</p><div><b>PKR ${p}</b>${addBtn(id,n)}</div></article>`)}
 document.querySelectorAll("[data-name]").forEach(e=>e.textContent=SHOP.name);
 const wa=t=>`https://wa.me/${SHOP.wa}?text=${encodeURIComponent(t)}`;
