@@ -8,7 +8,7 @@ document.querySelectorAll("[data-name]").forEach(e=>e.textContent=SHOP.name);
 const wa=t=>`https://wa.me/${SHOP.wa}?text=${encodeURIComponent(t)}`;
 document.querySelectorAll("[data-wa]").forEach(a=>{a.href=wa(a.dataset.wa||"Hello Saag Point, I would like to order.");a.target="_blank";a.rel="noopener"});
 const total=()=>Object.keys(q).reduce((s,k)=>s+all[k][2]*q[k],0);
-function draw(){$("n").textContent=Object.values(q).reduce((a,b)=>a+b,0);
+function draw(){document.querySelector(".cartf").hidden=!total();$("n").textContent=Object.values(q).reduce((a,b)=>a+b,0);
 $("cart").innerHTML=total()?Object.keys(q).map(k=>`<div><span>${all[k][1]} × ${q[k]}</span><span><button class="add" type="button" data-del="${k}" aria-label="Remove one ${all[k][1]}">−</button>${addBtn(k,all[k][1])}</span></div>`).join("")+`<div><b>Total</b><b>PKR ${total()}</b></div>`:"<p>Your order is empty. Add something from the menu.</p>";
 try{localStorage.setItem("sp-cart2",JSON.stringify(q))}catch(e){}}
 let timer;function toast(m){$("toast").textContent=m;$("toast").classList.add("on");clearTimeout(timer);timer=setTimeout(()=>$("toast").classList.remove("on"),1600)}
@@ -18,13 +18,14 @@ if(d.del){if(!--q[d.del])delete q[d.del];draw()}
 if(b.classList.contains("open"))$("sheet").showModal();
 if(b.id==="x")$("sheet").close();
 if(d.copy)(navigator.clipboard?navigator.clipboard.writeText(d.copy):Promise.reject()).then(()=>toast("Number copied"),()=>toast("Number: "+d.copy))});
-$("send").onclick=()=>{const n=$("nm").value.trim(),a=$("ad").value.trim();
-if(!total()||!n||!a){$("err").textContent="Add an item, then enter your name and address.";return}
-$("err").textContent="";open(wa(`Order:\n${Object.keys(q).map(k=>all[k][1]+" x"+q[k]).join("\n")}\nTotal: PKR ${total()}\nName: ${n}\nAddress: ${a}`),"_blank")};
+$("send").onclick=()=>{const n=$("nm").value.trim(),a=$("ad").value.trim(),p=$("ph").value.trim();
+if(!total()||!n||!p||!a){$("err").textContent="Add an item, then enter your name, phone number and address.";return}
+$("err").textContent="";open(wa(`Order:\n${Object.keys(q).map(k=>all[k][1]+" x"+q[k]).join("\n")}\nTotal: PKR ${total()}\nName: ${n}\nPhone: ${p}\nAddress: ${a}`),"_blank")};
 draw();
 document.querySelectorAll(".zoom").forEach(b=>b.onclick=()=>{const i=b.firstElementChild,z=$("big").firstElementChild;z.src=i.src;z.alt=i.alt;$("big").showModal()});
 $("big").onclick=()=>$("big").close();
 
 const links=[...document.querySelectorAll("nav a")];
-const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.hash==="#"+e.target.id))}),{rootMargin:"-40% 0px -55% 0px"});
+document.body.classList.add("athome");
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.body.classList.toggle("athome",e.target.id==="home");if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.hash==="#"+e.target.id))}),{rootMargin:"-40% 0px -55% 0px"});
 document.querySelectorAll("main section[id]").forEach(s=>spy.observe(s));
