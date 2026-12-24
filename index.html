@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12301F">
+  <meta name="description" content="Fresh Sarson ka Saag, tandoor-kissed Makki ki Roti and proper Punjabi comfort food. Order direct on WhatsApp.">
+  <title>Saag & Roti — Desi Swad, Dil Se</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Saag and Roti home">
+      <img src="images/brand-mark.svg" alt="" width="46" height="46">
+      <span><strong data-shop-name>Saag & Roti</strong><small>PURE PUNJABI COMFORT</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#menu">Menu</a><a href="#deals">Deals</a><a href="#story">Our story</a><a href="#gallery">Gallery</a><a href="#visit">Find us</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-trigger" id="cartOpen" aria-label="Open your basket"><span>Bag</span><b id="cartCount">0</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 11.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.4L21 8H6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg></button>
+      <a class="button button-small button-yellow" data-wa href="#" target="_blank" rel="noopener"><span class="wa-mark">◉</span> Order on WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-photo" data-hero-image role="img" aria-label="A traditional Punjabi serving of sarson ka saag and makki ki roti"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow"><i></i> A LITTLE PUNJAB ON YOUR PLATE</p>
+        <h1>Saag season.<br><em>Roti reason.</em></h1>
+        <p class="hero-copy">Slow-cooked sarson ka saag. Golden makki ki roti. The kind of comfort that takes you straight home.</p>
+        <p class="urdu-line">“Desi swad, dil se.” <span>— har niwalay mein apnapan</span></p>
+        <div class="hero-buttons"><a class="button button-yellow" href="#menu">Explore the menu <span>↗</span></a><a class="button button-glass" data-wa href="#" target="_blank" rel="noopener"><span class="wa-mark">◉</span> Order on WhatsApp</a></div>
+        <div class="hero-note"><span class="note-dot"></span> FRESHLY PREPARED · MADE TO ORDER</div>
+      </div>
+      <div class="hero-stamp"><span>100%</span><small>DESI<br>COMFORT</small><b>✳</b></div>
+      <img class="flower flower-one" src="images/mustard-flower.svg" alt="" aria-hidden="true">
+      <img class="flower flower-two" src="images/mustard-flower.svg" alt="" aria-hidden="true">
+      <a class="scroll-cue" href="#menu"><span></span> SCROLL TO TASTE</a>
+    </section>
+
+    <section class="ticker" aria-label="Our promise"><div class="ticker-track"><span>FRESH SAAG</span><b>✳</b><span>HOT MAKKI ROTI</span><b>✳</b><span>DESI MAKHAN</span><b>✳</b><span>MADE WITH Apnapan</span><b>✳</b><span>FRESH SAAG</span><b>✳</b><span>HOT MAKKI ROTI</span><b>✳</b><span>DESI MAKHAN</span><b>✳</b></div></section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading reveal"><div><p class="eyebrow dark-eyebrow">STRAIGHT FROM OUR DEGH</p><h2>The good stuff<span>.</span></h2></div><p>Simple ingredients. Slow cooking. Big desi energy.<br><small>Menu prices in Pakistani Rupees (PKR).</small></p></div>
+      <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="deal-section" id="deals">
+      <div class="deal-orbit"></div>
+      <div class="deal-copy reveal"><p class="eyebrow">THORA EXTRA, THORI BACHAT</p><h2>Good food.<br><em>Better scenes.</em></h2><p>Gather your people. We’ll bring the comfort.</p><span class="deal-aside">Zyada pyaar, ek hi dastarkhwan.</span></div>
+      <div class="deals-grid" id="dealsGrid"></div>
+      <img class="deal-flower" src="images/mustard-flower.svg" alt="" aria-hidden="true">
+    </section>
+
+    <section class="story-section section" id="story">
+      <div class="story-image reveal"><img data-image="tandoor" src="images/tandoor-kitchen.webp" alt="Traditional tandoor cooking in a warm village kitchen" loading="lazy"><div class="image-caption"><span>THE ART OF SLOW COOKING</span><b>From mitti to magic.</b></div></div>
+      <div class="story-copy reveal"><p class="eyebrow dark-eyebrow">OUR KIND OF COMFORT</p><h2>Purani riwayat.<br><em>Naya andaaz.</em></h2><p>Some flavours don't need an introduction. Saag simmered low and slow, makki ki roti patted by hand, and a little desi makhan melting on top — that's our idea of a perfect meal.</p><p>We keep the menu focused on the classics, prepared fresh and served with the warmth of a Punjabi dastarkhwan.</p><div class="story-sign"><span>کھانے میں محبت</span><small>GOOD FOOD, GOOD FEELING.</small></div></div>
+    </section>
+
+    <section class="field-banner">
+      <img data-image="fields" src="images/mustard-fields.webp" alt="Golden mustard flowers in a Punjabi field" loading="lazy">
+      <div class="field-overlay"></div><div class="field-quote reveal"><span>✳</span><h2>Gaon ka swaad.<br>Shehar ke naam.</h2><p>Rooted in tradition, served with a little extra love.</p></div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading reveal"><div><p class="eyebrow dark-eyebrow">A FEAST FOR THE EYES</p><h2>Made to be <em>shared.</em></h2></div><p>Little moments, big cravings.<br><small>Tap a photo to take a closer look.</small></p></div>
+      <div class="gallery-grid">
+        <button class="gallery-tile tile-large" data-gallery-image="hero" aria-label="View saag and roti"><img src="images/saag-roti-hero.webp" alt="Sarson ka saag and makki ki roti" loading="lazy"><span>THE SIGNATURE PLATE ↗</span></button>
+        <button class="gallery-tile" data-gallery-image="saag" aria-label="View sarson ka saag"><img src="images/sarson-ka-saag.webp" alt="A bowl of slow-cooked sarson ka saag" loading="lazy"><span>SLOW-COOKED SAAG ↗</span></button>
+        <button class="gallery-tile" data-gallery-image="roti" aria-label="View makki ki roti"><img src="images/makki-ki-roti.webp" alt="Golden makki ki roti" loading="lazy"><span>HOT OFF THE TAWA ↗</span></button>
+        <button class="gallery-tile" data-gallery-image="tandoor" aria-label="View tandoor kitchen"><img src="images/tandoor-kitchen.webp" alt="Traditional tandoor kitchen" loading="lazy"><span>THE TANDOOR STORY ↗</span></button>
+      </div>
+    </section>
+
+    <section class="visit-section" id="visit">
+      <div class="visit-card reveal"><p class="eyebrow">COME THROUGH</p><h2>Find your<br><em>happy place.</em></h2><div class="visit-detail"><span class="detail-icon">⌖</span><div><small>OUR ADDRESS</small><p data-address></p></div></div><div class="visit-detail"><span class="detail-icon">◷</span><div><small>OPENING HOURS</small><p id="hoursText">Monday – Sunday · 11:00 AM – 10:00 PM</p></div></div><a class="button button-yellow" id="mapButton" href="#" target="_blank" rel="noopener">Get directions ↗</a></div>
+      <div class="map-panel reveal" id="mapPanel"><div class="map-placeholder"><div class="map-grid"></div><div class="map-road road-one"></div><div class="map-road road-two"></div><div class="map-park"></div><div class="map-pin"><span>⌖</span></div><div class="map-label">YOUR NEXT DESI FOOD STOP</div><div class="map-coordinates">FIND US ON THE MAP</div></div><iframe class="map-embed" id="mapEmbed" title="Shop location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" hidden></iframe></div></div>
+    </section>
+
+    <section class="contact-strip" id="contact">
+      <div><p class="eyebrow">CRAVING SOMETHING DESI?</p><h2>Let's get you fed.</h2><a class="contact-phone" id="phoneLink" href="#contact" hidden></a></div><a class="button button-yellow" data-wa href="#" target="_blank" rel="noopener">Chat & order <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top"><a class="brand footer-brand" href="#home"><img src="images/brand-mark.svg" alt="" width="48" height="48"><span><strong data-shop-name>Saag & Roti</strong><small>PURE PUNJABI COMFORT</small></span></a><p>Desi swad, dil se.<br><span>Made for the love of good food.</span></p><div class="footer-social" id="socialLinks"></div></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> <span data-shop-name>Saag & Roti</span>. All good things served fresh.</span><span>MADE WITH <b>♥</b> IN PAKISTAN</span><a href="#home">BACK TO TOP ↑</a></div>
+  </footer>
+
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your basket" aria-hidden="true">
+    <div class="cart-head"><div><p class="eyebrow dark-eyebrow">YOUR DASTARKHWAN</p><h2>Your basket<span>.</span></h2></div><button class="icon-button" id="cartClose" aria-label="Close basket">×</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">Your basket is waiting for something delicious.</p></div>
+    <div class="cart-bottom"><div class="checkout-fields"><label>Your name<input id="customerName" type="text" autocomplete="name" placeholder="Name" required></label><label>Delivery address<input id="customerAddress" type="text" autocomplete="street-address" placeholder="House, street, area" required></label></div><div class="cart-total"><span>Subtotal</span><strong id="cartTotal">PKR 0</strong></div><p>Delivery charges, if any, can be confirmed on WhatsApp.</p><button class="button button-green checkout-button" id="checkoutButton">Send order on WhatsApp ↗</button></div>
+  </aside>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button id="lightboxClose" aria-label="Close image">×</button><img id="lightboxImage" src="" alt="Expanded gallery image"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
