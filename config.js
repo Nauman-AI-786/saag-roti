@@ -1,8 +1,5 @@
-window.SAAG_POINT = {
-  name: "Saag Point",
-  address: "Grace Crown Hotel, Committee Chowk, Rawalpindi",
-  mapUrl: "https://maps.app.goo.gl/WhhHfNAZBvRxR8E68",
-  whatsapp: "923215013430",
-  phones: ["0321-5013430", "0321-5099211"],
-  paymentNumber: "0321-5013430"
-};
+// Rates aur number yahan badlein: [naam, rate, photo]
+const SHOP={wa:"923215013430",
+main:[["Saag Plate + Makhan Pera + Achar",300,"saag"],["Makki ki Roti (1 Pc)",100,"roti"],["Makki Roti (Makhan wali)",150,"makhan"],["Lassi",200,"lassi"],["2 Roti + Saag + Makhan Pera",450,"combo"],["2 Roti + Saag (Makhan wala)",600,"combo"]],
+extra:[["Lemon Soda",120],["Apple Shake",250],["Banana Shake",250],["Mango Shake",250],["Strawberry Shake",300],["Cream Chaat",270],["Chana Chaat",200],["Dahi Bhallay",200]]};
+SHOP.main[4][2]="combo";
