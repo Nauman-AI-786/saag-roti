@@ -50,3 +50,18 @@ label{display:block;margin-top:12px;font-weight:800;font-size:14px}input{display
 .grid,.lists .grid,.gal{grid-template-columns:1fr 1fr;gap:10px}
 nav{left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));translate:none;gap:0;padding:5px;border-radius:26px}nav a{flex:1;min-width:0;font-size:10px;border-radius:20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.gal{grid-template-columns:repeat(3,1fr)}#th{font-size:22px}
+@media(max-width:800px){.gal{grid-template-columns:1fr 1fr}.gal figure:first-child{grid-column:1/-1}.brand img{height:64px}header{gap:6px}#lg{padding:6px 12px}}
+/* dark: black and gold */
+[data-theme=dark]{--g:#ecc871;--c:#0a0907;--line:#ecc87140;--soft:#14110bd9}
+[data-theme=dark] body{color:#f6efdd;background:#050505}
+[data-theme=dark] body:before{content:"";position:fixed;inset:0;z-index:-1;background:url(images/wall-gold.webp) left center/cover}
+[data-theme=dark] :is(h1 span,h2,.group,.item b,dd span){color:var(--g)}
+[data-theme=dark] :is(.item,.deals article,.green-panel,footer,input,dialog,nav){background:#12100cf0;color:#f6efdd}
+[data-theme=dark] .green-panel{background:#050505a6}
+[data-theme=dark] :is(.item,.deals article,.tile,.hero .bg,figure img,iframe,nav){border:1px solid var(--line)}
+[data-theme=dark] nav a.on,[data-theme=dark] nav a:hover{background:var(--g);color:var(--c)}
+[data-theme=dark] :is(.btn.green,.btn.wa,#send,.float) img[src$="whatsapp.svg"]{filter:brightness(0)}
+[data-theme=dark] .float{background:var(--g);color:var(--c)}[data-theme=dark] .cartf{background:#12100c;color:var(--g)}
+[data-theme=dark] .gm{filter:brightness(0) invert(1)}
