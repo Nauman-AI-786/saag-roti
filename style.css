@@ -111,11 +111,12 @@ header{flex-wrap:nowrap;justify-content:flex-start;gap:16px}
 @media(max-width:360px){.brand img{height:124px}.acts{gap:5px}}
 @media(max-width:800px){.side .ur{font-size:15px;white-space:nowrap}[data-theme=floral] .side{flex:0 1 auto;padding:10px 8px}}
 .dev{margin-top:6px;font-size:12px}.dev p{opacity:.8}.dev a{display:inline-block;margin-top:6px;padding:5px 14px;border:1px solid #ffffff66;border-radius:99px;font-weight:800}
-/* logo medallion: clean ivory disc, teal and plum rings, no grey shadow */
-header .brand{display:grid;place-items:center;flex:none;width:236px;height:236px;margin:8px auto 8px 8px;margin-inline-end:auto;border-radius:50%;background:radial-gradient(circle,#fff 52%,#f8ecd6);box-shadow:0 0 0 3px #0f4f55,0 0 0 8px #fffaf0,0 0 0 10px #6b2749;isolation:isolate}
-header .brand:before{content:"";position:absolute;inset:7px;z-index:0;border:2px dotted #b9785a;border-radius:50%;background:none;animation:spin 60s linear infinite}
-header .brand img{position:relative;height:auto;width:196px;filter:none}
-@keyframes spin{to{rotate:1turn}}
-@media(max-width:800px){header .brand{width:164px;height:164px;margin:8px 0 8px 4px}header .brand img{width:140px}}
-@media(max-width:360px){header .brand{width:132px;height:132px}header .brand img{width:112px}}
-@media(prefers-reduced-motion:reduce){header .brand:before{animation:none}}
+/* logo on its own: no disc, rings or shadow */
+header .brand:before{display:none}header .brand img{height:auto;width:220px;filter:none}
+[data-theme=floral] header{background:linear-gradient(#f7f3f8 78%,#f7f3f800)}
+@media(max-width:800px){header .brand img{width:164px}}
+@media(max-width:360px){header .brand img{width:132px}}
+/* one logo per theme */
+[data-theme=dark] .brand img{content:url(images/logo-dark.webp)}
+[data-theme=light] .brand img{content:url(images/logo-light.webp)}
+[data-theme=floral] .brand img{content:url(images/logo-floral.webp)}
