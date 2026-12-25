@@ -99,3 +99,15 @@ nav{left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));translate:
 [data-theme=dark] .brand:before{background:radial-gradient(closest-side,#a9e8c533,transparent)}
 @media(max-width:800px){header{flex-wrap:wrap;justify-content:center;row-gap:12px}.brand{flex-basis:100%;display:flex;justify-content:center;margin:0}.brand:before{inset:-4% 20%}.brand img{height:184px}}
 [data-theme=floral] header .btn{background:#fffffff2}
+/* header: logo joined with name line, hours and buttons */
+header{flex-wrap:nowrap;justify-content:flex-start;gap:16px}
+.brand{flex:none;display:block;margin:0;margin-inline-end:auto}.brand:before{inset:-6%}
+.side{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.side .ur{font:700 22px/1.9 'Noto Nastaliq Urdu',serif;color:var(--g)}.meta{font-size:13px;font-weight:800;opacity:.85}
+.acts{display:flex;gap:8px}[data-theme=floral] .side{background:#fffffff2;padding:12px 14px;border-radius:24px;border:1px solid var(--line)}
+.credit{margin-top:24px;padding-top:14px;border-top:1px solid #ffffff33;font-size:13px}
+@media(max-width:800px){header{flex-wrap:nowrap;justify-content:center;gap:10px;padding-inline:12px}.brand{flex:none;margin:0}.brand img{height:154px}
+.side{flex:1;min-width:0;align-items:center;text-align:center}.side .ur{font-size:17px}header #lg{margin:0}}
+@media(max-width:360px){.brand img{height:124px}.acts{gap:5px}}
+@media(max-width:800px){.side .ur{font-size:15px;white-space:nowrap}[data-theme=floral] .side{flex:0 1 auto;padding:10px 8px}}
+.dev{margin-top:6px;font-size:12px}.dev p{opacity:.8}.dev a{display:inline-block;margin-top:6px;padding:5px 14px;border:1px solid #ffffff66;border-radius:99px;font-weight:800}
