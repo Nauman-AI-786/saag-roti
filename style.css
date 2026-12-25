@@ -73,3 +73,21 @@ nav{left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));translate:
 .hero .bg{object-position:center}video{width:100%;max-width:340px;margin-top:20px;border-radius:24px;display:block}.story figure img{aspect-ratio:1;object-fit:cover}.item,.gal img{box-shadow:0 14px 30px #0006}
 .two figure img+img{margin-top:14px}.gal figure:last-child:nth-child(even){grid-column:auto}@media(max-width:800px){.gal figure:last-child:nth-child(even){grid-column:1/-1}}@media(min-width:801px){.gal{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:800px){header .top{display:none}}
+
+/* floral: teal and plum from the wallpaper */
+[data-theme=floral]{--g:#0f4f55;--c:#fbf8fb;--line:#5b2a4533;--soft:#ffffffd9}
+[data-theme=floral] body{background:#f6f2f7;color:#143c42}
+[data-theme=floral] body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(#ffffff40,#ffffff40),url(images/wall-flower.webp) center/cover}
+[data-theme=floral] :is(h1,h2,.group){color:#0f4f55;text-shadow:0 0 14px #fff,0 0 4px #fff}
+[data-theme=floral] :is(h1 span,.item b,.deals b,dd span){color:#6b2749}
+[data-theme=floral] .panel:not(.hero,.green-panel){background:#fbf8fbb8}
+[data-theme=floral] .copyhead{background:#fffc;padding:24px;border-radius:28px}
+[data-theme=floral] :is(.item,.deals article,.tile,dialog){background:#fffffff2;border:1px solid var(--line)}
+[data-theme=floral] .green-panel{background:#0f4f55eb}[data-theme=floral] .green-panel :is(h2,.group){color:#fff;text-shadow:none}
+[data-theme=floral] footer{background:#4d1f38}
+[data-theme=floral] :is(.add,.btn.green,.btn.wa,#send,nav,.float){background:#0f4f55;color:#fff}
+[data-theme=floral] nav a.on,[data-theme=floral] nav a:hover{background:#fff;color:#6b2749}
+/* gallery: tawa cook big, roti small */
+.gal figure:nth-child(2){grid-column:span 2;grid-row:span 2}
+@media(max-width:800px){.gal figure:nth-child(2){grid-column:1/-1;grid-row:auto}.gal figure:last-child:nth-child(even){grid-column:auto}}
+#th{width:48px;padding:0}
