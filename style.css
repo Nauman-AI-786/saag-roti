@@ -120,3 +120,33 @@ header .brand:before{display:none}header .brand img{height:auto;width:220px;filt
 [data-theme=dark] .brand img{content:url(images/logo-dark.webp)}
 [data-theme=light] .brand img{content:url(images/logo-light.webp)}
 [data-theme=floral] .brand img{content:url(images/logo-floral.webp)}
+/* order sheet */
+#sheet{padding:0;width:min(440px,94vw);max-height:90dvh;overflow:hidden;background:#fbf8f2;color:#143c42;border:0;--g:#0f4f55;--c:#fff;--line:#0f4f551f}
+#sheet[open]{display:flex;flex-direction:column}
+.ohead{display:flex;align-items:center;gap:12px;padding:14px 16px;background:#0f4f55;color:#fff}.ohead img{width:54px}.ohead h2{margin:0;font-size:24px;color:#fff;text-shadow:none}.ohead p{font-size:12px;opacity:.85}
+#sheet #x{float:none;margin-inline-start:auto;width:38px;height:38px;border-radius:50%;background:#ffffff1f;color:#fff;font-size:16px;cursor:pointer}
+.obody{overflow:auto;padding:12px 16px;flex:1;min-height:0}
+#cart .row{justify-content:flex-start;gap:10px;margin-bottom:8px;padding:8px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.row>img{width:54px;height:54px;object-fit:cover;border-radius:12px}.row .nm{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.35}.row .nm strong{font-size:14px}.row .nm b{font-size:13px;color:#6b2749}
+.step{display:flex;align-items:center;gap:8px;padding:3px;border-radius:99px;background:#0f4f5512}.step button{width:30px;height:30px;border:0;border-radius:50%;background:#0f4f55;color:#fff;font-size:18px;cursor:pointer}.step em{font-style:normal;font-weight:800;min-width:14px;text-align:center}
+.how{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}.how label{margin:0}.how input{position:absolute;opacity:0}.how span{display:grid;place-items:center;min-height:44px;padding:6px;text-align:center;border:1.5px solid var(--line);border-radius:14px;font-size:13px;cursor:pointer}.how input:checked+span{border-color:#0f4f55;background:#0f4f55;color:#fff}.how input:focus-visible+span{outline:3px solid #5c9c7c}
+#sheet input:not([type=radio]){background:#fff;color:#143c42;border:1px solid var(--line)}#adl[hidden]{display:none}
+.ofoot{padding:8px 16px 14px;border-top:1px solid var(--line);background:#fff}#sheet #err{min-height:0;font-size:13px;color:#a3243b}.sum{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-weight:800}.sum b{font-size:22px;color:#6b2749}
+#sheet #send{background:#0f4f55;color:#fff;border-color:#0f4f55}#sheet #send img{filter:brightness(0) invert(1)}
+@media(max-width:800px){.float{width:48px;height:48px}}
+#sheet .ohead h2#oh{color:#fff;text-shadow:none}
+.deals img.banner{aspect-ratio:3/2;object-fit:contain}
+/* deals as hand-torn coupons */
+.deals{grid-template-columns:1fr;gap:38px;max-width:620px;margin-inline:auto;padding-top:8px}
+.deals article,[data-theme] .deals article{display:block;position:relative;overflow:visible;padding:10px 10px 0;background:none;border:0;color:#3b2340;rotate:-1.2deg;filter:drop-shadow(0 14px 18px #0006)}
+.deals article:nth-child(even){rotate:1.2deg}
+.deals article:before{content:"";position:absolute;top:-12px;left:50%;translate:-50% 0;z-index:2;width:104px;height:26px;rotate:-3deg;background:#e09f7dd9;clip-path:polygon(0 12%,6% 0,94% 6%,100% 0,97% 50%,100% 100%,93% 90%,5% 100%,0 88%,4% 50%)}
+.deals article>img{width:100%;aspect-ratio:3/2;object-fit:cover;background:#f6f1e7;border:8px solid #f6f1e7;border-bottom:0;border-radius:14px 14px 0 0;margin:-10px 0 0}
+.deals article>img{width:100%;margin:0}
+.deals article{padding:0}
+.deals .stub{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:10px;padding:18px 16px 24px;border-top:3px dashed #3b234055;background:#f6f1e7;
+clip-path:polygon(0 0,100% 0,100% 88%,95% 100%,90% 90%,85% 100%,80% 90%,75% 100%,70% 90%,65% 100%,60% 90%,55% 100%,50% 90%,45% 100%,40% 90%,35% 100%,30% 90%,25% 100%,20% 90%,15% 100%,10% 90%,5% 100%,0 88%)}
+.deals .stub h3{font-size:20px;color:#3b2340;text-shadow:none}.deals .stub b{font:800 26px var(--h);color:#a4523a}
+.deals .stub .btn{flex:none;background:#3b2340;border-color:#3b2340;color:#f6f1e7}
+@media(min-width:1100px){.deals{grid-template-columns:repeat(3,1fr);max-width:none;gap:24px}}
+.deals article,[data-theme=dark] .deals article,[data-theme=floral] .deals article{border:0;background:none}
